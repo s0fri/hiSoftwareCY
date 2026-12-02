@@ -60,7 +60,7 @@ Suggestions and improvements are welcome. Open an issue to discuss an idea, or s
 
 ## Contact
 
-- GitHub: [@YOUR-USERNAME](https://github.com/s0fri)
+- GitHub: [@s0fri](https://github.com/s0fri)
 - Email: m.benbada.infg@lagh-univ.dz
 
 ## License
